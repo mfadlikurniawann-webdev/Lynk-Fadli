@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+<!-- Judul & deskripsi ini yang muncul saat link dibagikan di WhatsApp/IG/LinkedIn. Ganti sesuai kebutuhan. -->
+<title>Fadli Kurniawan · Links</title>
+<meta name="description" content="Semua link Fadli Kurniawan di satu tempat: proyek, konten, dan kontak.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Fadli Kurniawan · Links">
+<meta property="og:description" content="Semua link Fadli Kurniawan di satu tempat: proyek, konten, dan kontak.">
+<!-- <meta property="og:image" content="https://domain-kamu.com/assets/og.jpg"> -->
+<meta name="theme-color" content="#F5F4F0">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+
+<script src="config.js"></script>
+<script>
+  /* Pasang tema & mode sebelum halaman digambar supaya tidak berkedip */
+  (function () {
+    var d = document.documentElement, c = window.LYNK || {}, q = new URLSearchParams(location.search);
+    var themes = ["ocean", "sunset", "forest", "grape", "rose"];
+    var t = q.get("theme");
+    d.dataset.theme = themes.indexOf(t) > -1 ? t : (themes.indexOf(c.theme) > -1 ? c.theme : "ocean");
+    var m = q.get("mode");
+    if (m !== "light" && m !== "dark") { try { m = localStorage.getItem("lynk-mode"); } catch (e) { m = null; } }
+    if (m !== "light" && m !== "dark") {
+      m = c.mode === "dark" || c.mode === "light" ? c.mode
+        : (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    }
+    d.dataset.mode = m;
+  })();
+</script>
+</head>
+<body>
+<main id="app"></main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<noscript><p style="padding:24px;text-align:center">Aktifkan JavaScript untuk melihat halaman ini.</p></noscript>
+<script src="app.js"></script>
+</body>
+</html>
